@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "build": "tsc interview.ts && node interview.js",
+    "start": "tsx interview.ts"
+  }
+}
